@@ -2,7 +2,7 @@
   "name": "horoshop-mcp-server",
   "version": "0.1.0",
   "private": true,
-  "description": "Unofficial MCP server for the Horoshop API",
+  "description": "Unofficial MCP server for stores built on Horoshop.ua",
   "type": "module",
   "scripts": {
     "build": "tsc -p tsconfig.json",
